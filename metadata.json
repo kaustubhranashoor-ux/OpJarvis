@@ -1,0 +1,6 @@
+{
+  "name": "J.A.R.V.I.S. AI Assistant",
+  "description": "Futuristic J.A.R.V.I.S. AI Assistant Command Centre for Android",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
